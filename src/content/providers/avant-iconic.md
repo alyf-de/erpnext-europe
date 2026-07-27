@@ -9,7 +9,6 @@ team_size: "1-5 employees"
 partner_tier: null
 industries: ["Real Estate", "Construction & Trades", "Retail & E-commerce"]
 languages: ["German", "English"]
-also_serves: ["Austria", "Switzerland"]
 ---
 ## Company Overview
 

@@ -30,8 +30,8 @@ team_size: "5-10 employees"
 partner_tier: null
 industries: ["Manufacturing", "Professional Services"]
 languages: ["German", "English"]
-also_serves: ["Austria"]
 ---
+
 ## Company Overview
 
 ### In which countries do you actively serve clients?
@@ -63,7 +63,6 @@ Edit the corresponding file in `src/content/providers/`. Fix inaccuracies, add m
 | `partner_tier` | No | Frappe partner tier (Bronze, Silver, Gold, Emerging, or null) |
 | `industries` | Yes | Array of industry focus areas |
 | `languages` | Yes | Array of languages the team works in |
-| `also_serves` | No | Array of additional countries served |
 
 ### Listing criteria
 
