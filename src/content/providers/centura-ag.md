@@ -6,7 +6,7 @@ country: "Switzerland"
 country_slug: "switzerland"
 year_founded: 2024
 team_size: "~5 employees"
-partner_tier: null
+partner_tier: "Entry"
 industries: ["Public Sector & Nonprofits", "Distribution & Logistics", "Technology & IT", "Manufacturing"]
 languages: ["German", "English"]
 ---
@@ -20,7 +20,7 @@ Switzerland
 
 ### Do you contribute to ERPNext core or maintain publicly available Frappe apps? If yes, please link them.
 
-Yes, maintains Swiss-specific ERPNext features through https://github.com/Centura-AG including QR invoices, CAMT import, PAIN export, and Swiss VAT declarations
+Yes, maintains Swiss-specific ERPNext features in its own Frappe apps, including QR invoices, CAMT import, PAIN export, Swiss VAT declarations and Swiss payroll
 
 ## Functional Coverage
 
@@ -29,12 +29,13 @@ Yes, maintains Swiss-specific ERPNext features through https://github.com/Centur
 - Accounting (Buchhaltung) — including Swiss-specific QR invoices, CAMT import, PAIN export, VAT declarations
 - Sales / Order Management (Auftragswesen) — full customer order lifecycle from quotation creation through order confirmation to invoicing and delivery, with real-time order tracking
 - Purchasing (Einkauf) — supplier and procurement management
+- Payroll (Lohn) — Swiss payroll with AHV, ALV, UVG, KTG, BVG, withholding tax and salary certificate
 - Warehouse / Inventory (Lager) — real-time stock management with goods receipt/issue tracking, multi-location inventory, and automated reordering
 - Custom modules developed on the Frappe Framework to fit specific business processes
 
 ### Do you cover local regulatory requirements (e.g. tax compliance, e-invoicing, payroll)?
 
-Yes, Swiss-specific regulatory requirements including QR invoices, CAMT/PAIN banking standards, and Swiss VAT declarations
+Yes, Swiss-specific regulatory requirements including QR invoices, CAMT/PAIN banking standards, Swiss VAT declarations and Swiss payroll
 
 ## Technical Capabilities
 
@@ -72,7 +73,7 @@ Yes, long-term support and 24/7 monitoring available
 
 ### What response times do you commit to?
 
-Quick response times (specific SLAs not detailed)
+Defined in the SLA per error class and service package (Basic, Advanced, Individual)
 
 ## References & Track Record
 
@@ -86,6 +87,7 @@ Named clients:
 - **direktkurier & büsslivermietung ag**: Courier and logistics company providing time-critical direct transport solutions throughout Switzerland and Europe, ISO 9001:2015 certified
 - **Helbling & Co. AG**: Engineering and metalworking firm providing machine building, metal construction, small-series manufacturing, and prototype solutions
 - **Magenbrot Rohner AG**: Traditional Swiss manufacturer and baker specializing in Magenbrot gingerbread
+- **WellPack AG**: Packaging manufacturer (corrugated board, foam, wood) documenting packaging data per item in ERPNext
 - **Stiftung Simpera**: Foundation training specialized assistance dogs to help people with disabilities regain independence
 
 Partners: Stieger Treuhand, Futur. Research partner: OST Ostschweizer Fachhochschule.
@@ -108,6 +110,8 @@ Exclusive Swiss hosting infrastructure with highest data protection standards; d
 - [ERPNext in der Schweiz (Centura)](https://centura.ch/erpnext)
 - [ERPNext Schweiz - Swiss-specific features (Centura)](https://centura.ch/erpnext-schweiz)
 - [Lösungen für KMUs (Centura)](https://centura.ch/loesungen)
+- [Lohn & Personal (Centura)](https://centura.ch/lohn-personal)
+- [Referenzen (Centura)](https://centura.ch/referenzen)
 - [Hosting in der Schweiz (Centura)](https://centura.ch/hosting)
 - [Individuelle Software-Anpassungen (Centura)](https://centura.ch/anpassung)
 - [Frappe Framework Lösungen (Centura)](https://centura.ch/frappe)
